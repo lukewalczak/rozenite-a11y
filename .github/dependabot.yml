@@ -10,4 +10,4 @@ updates:
       security:
         applies-to: security-updates
         patterns:
-          - "*"
+          - '*'
