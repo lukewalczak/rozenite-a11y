@@ -80,6 +80,7 @@ export type AccessibilitySystemState = {
   grayscaleEnabled: boolean;
   invertColorsEnabled: boolean;
   reduceTransparencyEnabled: boolean;
+  showBordersEnabled: boolean;
   fontScale: number;
 };
 
