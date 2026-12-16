@@ -1,5 +1,11 @@
 # rozenite-a11y
 
+## 0.3.0
+
+### Minor Changes
+
+- [#13](https://github.com/lukewalczak/rozenite-a11y/pull/13) [`4c76ab8`](https://github.com/lukewalczak/rozenite-a11y/commit/4c76ab82f2cd6a3c499d31a82207b59f7d3264d2) Thanks [@lukewalczak](https://github.com/lukewalczak)! - Report the iOS Show Borders setting (`AccessibilityInfo.isShowBordersEnabled`, React Native 0.89+) in the audit's system state.
+
 ## 0.2.0
 
 ### Minor Changes
