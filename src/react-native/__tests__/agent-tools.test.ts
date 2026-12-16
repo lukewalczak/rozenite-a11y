@@ -52,6 +52,7 @@ const makeAudit = (elements: AccessibilityElement[], takenAt = 1): Accessibility
     grayscaleEnabled: false,
     invertColorsEnabled: false,
     reduceTransparencyEnabled: false,
+    showBordersEnabled: false,
     fontScale: 1,
   },
   takenAt,

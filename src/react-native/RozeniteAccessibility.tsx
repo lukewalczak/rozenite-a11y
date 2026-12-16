@@ -14,8 +14,8 @@ import { getFiberRoots, measureHostInstance } from './runtime';
 
 const HIGHLIGHT_COLOR = '#ff4f7b';
 
-// Some of these settings exist on one platform only, and a query for a
-// missing one must not fail the whole audit.
+// Some of these settings exist on one platform or in newer React Native
+// versions only, and a query for a missing one must not fail the whole audit.
 const readSetting = (read: () => Promise<boolean>): Promise<boolean> => {
   try {
     return read().catch(() => false);
@@ -32,6 +32,7 @@ const getSystemState = async (): Promise<AccessibilitySystemState> => {
     grayscaleEnabled,
     invertColorsEnabled,
     reduceTransparencyEnabled,
+    showBordersEnabled,
   ] = await Promise.all([
     readSetting(() => AccessibilityInfo.isScreenReaderEnabled()),
     readSetting(() => AccessibilityInfo.isReduceMotionEnabled()),
@@ -39,6 +40,7 @@ const getSystemState = async (): Promise<AccessibilitySystemState> => {
     readSetting(() => AccessibilityInfo.isGrayscaleEnabled()),
     readSetting(() => AccessibilityInfo.isInvertColorsEnabled()),
     readSetting(() => AccessibilityInfo.isReduceTransparencyEnabled()),
+    readSetting(() => AccessibilityInfo.isShowBordersEnabled()),
   ]);
 
   return {
@@ -48,6 +50,7 @@ const getSystemState = async (): Promise<AccessibilitySystemState> => {
     grayscaleEnabled,
     invertColorsEnabled,
     reduceTransparencyEnabled,
+    showBordersEnabled,
     fontScale: PixelRatio.getFontScale(),
   };
 };

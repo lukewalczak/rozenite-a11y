@@ -186,6 +186,7 @@ function SystemState({ audit }: { audit: AccessibilityAudit }) {
     ['grayscaleEnabled', 'Grayscale'],
     ['invertColorsEnabled', 'Invert colors'],
     ['reduceTransparencyEnabled', 'Reduce transparency'],
+    ['showBordersEnabled', 'Show borders'],
   ];
   const active = flags.filter(([key]) => audit.system[key] === true);
 
